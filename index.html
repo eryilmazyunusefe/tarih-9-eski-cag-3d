@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Zaman Yolcuları • Blender &amp; Nano Banana 3D Tarih (s. 66–161)</title>
+  <title>Zaman Yolcuları • Eski Çağ Medeniyetleri 3D (9. Sınıf Tarih)</title>
   <style>
     :root {
       --wood-dark: #4e230d;
@@ -334,16 +334,15 @@
   <div id="welcome-modal" class="stardew-modal open" role="dialog" aria-modal="true">
     <div class="sm-shell wood-panel">
       <span class="info-kicker">OGM Materyal • 9. Sınıf Tarih • s. 66–161</span>
-      <h2 class="sm-title" style="margin-top:8px;">Blender &amp; Nano Banana Heykelsi 3D Dünya</h2>
+      <h2 class="sm-title" style="margin-top:8px;">Zaman Yolcuları: Eski Çağ Medeniyetleri 3D</h2>
       <div class="sm-portraits-row">
         <img id="wm-defne" class="sm-mini-p" alt="Defne" />
         <img id="wm-hasan" class="sm-mini-p" alt="Hasan Hoca" />
         <img id="wm-kerem" class="sm-mini-p" alt="Kerem" />
       </div>
       <p class="sm-desc">
-        Sağ üst köşedeki tüm paneller kaldırıldı! Artık <strong>yumuşak heykelsi 3D insan figürleri</strong> ve
-        <strong>eğimli kubbeli/sütunlu 3D anıtlar</strong> doğrudan <strong>Nano Banana 4-kadranlı UV skin haritalarıyla</strong>
-        kaplı. <strong>🎨 Skin Stüdyosu</strong>’ndan kendi UV dokunu yükleyip boyayabilirsin!
+        MEB OGM Materyal 9. Sınıf Tarih (2. Ünite, s. 66–161) konularını <strong>6 etkileşimli 3D bölüm</strong>,
+        konuşan tarihî karakterler, 12 anahtar kavram sözlüğü ve ünite ölçme testiyle keşfetmeye hazır mısın?
       </p>
       <button id="btn-start-app" class="wbtn green" type="button" style="font-size:14px;padding:10px 22px;">
         🎬 Sesli Başla &amp; 3D Dünyayı Aç!
@@ -1977,14 +1976,14 @@
       {k:'ziggurat',d:'Alt katı depo, orta katı tapınak/okul, üst katı rasathane olan Sümer yapısıdır.'}
     ];
     var AVATAR_TOPICS = {
-      defne:[{q:'Işık modu nasıl değişiyor?',a:'Aşağıdaki “☀️ Doğal” düğmesiyle Doğal, Öğle, Gün Batımı ve Ay Işığı & Meşale modlarını deneyebilirsin!'}],
-      kerem:[{q:'Skin haritası nasıl çalışıyor?',a:'Artık küp karakter yok! “🎨 Skin Stüdyosu”ndan Nano Banana 4-kadranlı UV haritasını yumuşak heykelsi 3D figürlere giydirebilirsin.'}],
+      defne:[{q:'Medeniyetler neden akarsu kıyısında kuruldu?',a:'Fırat, Dicle ve Nil gibi akarsular verimli tarım toprağı, sulama ve ulaşım imkânı sunduğu için ilk büyük medeniyetler bu havzalarda doğdu!'}],
+      kerem:[{q:'Hangi 5 medeniyet havzasını gezeceğiz?',a:'Anadolu, Mezopotamya, Mısır, Avrupa (Yunan–Roma) ve Türkistan bozkır medeniyetlerini zaman çizelgesi üzerinde adım adım keşfedeceğiz!'}],
       hasan:[{q:'Soru 16 (s. 160)?',a:'Konargöçerliğin avantajı doğaya uyum, pratik zekâ ve dayanıklılık; dezavantajı sürü yönetiminin tarımdan zor olmasıdır.'}],
       ali:[{q:'Soru 17–18 (s. 160–161)?',a:'Yılda 2 kez yaylak–kışlak göçü yapılır; ordu-millet disiplini, maden işçiliği ve taşınabilir sanat gelişti!'}],
       taru:[{q:'Çatalhöyük evleri?',a:'Çatıdaki karanlık kapıdan ahşap merdivenle ineriz; sokak yoktur!'}],
       enlil:[{q:'MÖ 3200 Çivi Yazısı?',a:'Artı ürün tahıl çuvallarını saymak için yaş kil tablete çizerek bulduk!'}],
       rahip:[{q:'Ensi/Patesi nedir?',a:'Sümer şehir devletlerinde kral aynı zamanda başrahiptir.'}],
-      firavun:[{q:'Piramitler?',a:'Gerçek 4 yüzlü eğimli kireçtaşı piramit ve altın piramidion! Ahiret inancı ve geometrinin eseri.'}],
+      firavun:[{q:'Piramitler neden yapıldı?',a:'Piramitler, ahiret inancımızın, merkezi otoritenin ve antik Mısır geometrisinin en görkemli anıt mezarlarıdır!'}],
       tavananna:[{q:'Kadeş (MÖ 1280)?',a:'Tarihin bilinen ilk yazılı antlaşmasıdır; Pankuş Meclisi yönetime katılır.'}],
       roma_cmd:[{q:'Testudo?',a:'Kalkanları üst üste kilitleyip ok yağmurundan korunuruz!'}],
       mete:[{q:'Onlu Sistem & Turan?',a:'MÖ 209’da kurdum! Merkez sahte ricat yapar, kanatlar sarar.'}],
@@ -2006,43 +2005,43 @@
     ];
     var EPISODE_SCRIPTS = [
       [
-        {speaker:'hasan',emo:'happy',text:'Sağ üstteki panelleri tamamen temizledik! Artık tüm ESKİ ÇAĞ 3D sahnesi ve heykelsi figürlerimiz ferah bir ekranda!',emote:'wave'},
-        {speaker:'defne',emo:'happy',text:'Blender ve Nano Banana uyumlu 4-kadranlı UV skin haritamız yumuşak yüzler, kaftanlar ve kıvrımlı kubbeleri süslüyor!',emote:'jump'},
-        {speaker:'kerem',emo:'curious',text:'“🎨 Skin Stüdyosu” düğmesinden istediğin figürün kıyafetini veya anıtın dokusunu canlı boyayabilirsin!',emote:'think'},
-        {speaker:'hasan',emo:'proud',text:'Bölümler arası geçişte izin sormaya devam ediyoruz. İlk sorumuz geliyor!',emote:'wave'},
+        {speaker:'hasan',emo:'happy',text:'Hoş geldiniz gençler! 2. Ünite Eski Çağ Medeniyetleri yolculuğumuza beş büyük medeniyet havzasını inceleyerek başlıyoruz.',emote:'wave'},
+        {speaker:'defne',emo:'happy',text:'Anadolu, Mezopotamya, Mısır, Akdeniz ve Türkistan haritada yan yana görünüyor! Aşağıdaki zaman çizelgesiyle çağlar arası ilerleyebiliriz.',emote:'jump'},
+        {speaker:'kerem',emo:'curious',text:'“📖 12 Kavram” sözlüğünden artı ürün, ziggurat, onlu sistem ve töre gibi temel kavramlara da hemen bakabiliriz!',emote:'think'},
+        {speaker:'hasan',emo:'proud',text:'Harika! İlk durağımız olan Tarım Devrimi’ne geçmeden önce küçük bir ısınma sorusuyla başlayalım.',emote:'wave'},
         {type:'choice',speaker:'kerem',prompt:'Mete Han’ın MÖ 209’da kurduğu ünlü ordu düzeninin adı nedir?',opts:['A) Onlu Sistem','B) Senato','C) Ziggurat'],ans:0,okMsg:'Doğru! Onlu Sistem dünya askerlik tarihine örnek oldu!',badMsg:'Doğru cevap A) Onlu Sistem!'}
       ],
       [
-        {speaker:'taru',emo:'happy',text:'Taş halkalı Göbeklitepe ve Çatalhöyük’e hoş geldiniz! Eğimli güneş ışığı buğday tarlalarında yumuşak gölgeler oluşturuyor.',emote:'wave'},
-        {speaker:'defne',emo:'curious',text:'Çatalhöyük evlerinin çatılarındaki giriş kapıları ve ahşap merdivenler çok gerçekçi duruyor!',emote:'think'},
-        {speaker:'kerem',emo:'surprised',text:'Tepedeki Göbeklitepe T-dikilitaşlarının kabartmalı taş dokusu ışıkta ne güzel görünüyor!',emote:'jump'},
+        {speaker:'taru',emo:'happy',text:'Neolitik Çağ’a hoş geldiniz! Sabanla toprağı sürüp buğday yetiştirerek yerleşik yaşama geçtik.',emote:'wave'},
+        {speaker:'defne',emo:'curious',text:'Çatalhöyük’te evler birbirine bitişik ve sokak yok; insanlar çatılardaki girişlerden ahşap merdivenle içeri iniyor!',emote:'think'},
+        {speaker:'kerem',emo:'surprised',text:'MÖ 9600’e uzanan Göbeklitepe’deki T biçimli dikilitaşlar, tam yerleşik tarımdan bile önce anıtsal inanç merkezleri kurulduğunu kanıtlıyor!',emote:'jump'},
         {speaker:'enlil',emo:'proud',text:'Artı ürünü kaydetmek için MÖ 3200’de yaş kil tablete çivi yazısını çizdim ve Tarih Çağlarını başlattım!',emote:'wave'},
         {type:'choice',speaker:'enlil',prompt:'Çivi yazısının icadını tetikleyen ihtiyaç hangisiydi?',opts:['A) Deniz savaşı','B) Artı ürünün kaydını tutmak','C) Piramit boyamak'],ans:1,okMsg:'Tebrikler! Artı ürünün kaydı yazıyı doğurdu!',badMsg:'Doğru cevap B) Artı ürünün kaydını tutmak!'}
       ],
       [
-        {speaker:'kerem',emo:'curious',text:'Gün batımı ışığında 5 medeniyeti değiştirip anatomik atlı süvarilerin Turan Taktiğini izle!',emote:'jump'},
-        {speaker:'tavananna',emo:'proud',text:'Hattuşa’da Pankuş Meclisi kralla yönetime katılır; Kadeş (MÖ 1280) ilk yazılı antlaşmadır!',emote:'wave',triggerCiv:'hitit'},
-        {speaker:'roma_cmd',emo:'serious',text:'5 yivli silindirik sütunlu Roma Tapınağımız ve Testudo kalkan duvarımız hazır!',emote:'jump',triggerCiv:'roma'},
-        {speaker:'mete',emo:'proud',text:'Kubbeli otağımın önünde, Pazırık eyerli bozkır atlarımızla canlı Turan (Hilal) Taktiğini izleyin!',emote:'wave',triggerCiv:'hun'},
+        {speaker:'kerem',emo:'curious',text:'Eski Çağ’da yönetim anlayışları ve savaş taktikleri nasıl şekillendi? Beş büyük medeniyeti sırayla inceleyelim!',emote:'jump'},
+        {speaker:'tavananna',emo:'proud',text:'Hattuşa’da Pankuş Meclisi kralla yönetime katılır; Kadeş (MÖ 1280) tarihin bilinen ilk yazılı antlaşmasıdır!',emote:'wave',triggerCiv:'hitit'},
+        {speaker:'roma_cmd',emo:'serious',text:'Roma’da Senato yönetimi güçlendirirken lejyonlarımız Testudo kalkan düzeniyle ok yağmurundan korunur!',emote:'jump',triggerCiv:'roma'},
+        {speaker:'mete',emo:'proud',text:'MÖ 209’da kurduğum Onlu Sistem ve Turan (Hilal) Taktiği ile bozkır süvarilerimiz düşmanı kuşatır!',emote:'wave',triggerCiv:'hun'},
         {type:'choice',speaker:'mete',prompt:'Turan Taktiğinde merkezin düşmanı çekmek için geri çekilmesine ne denir?',opts:['A) Testudo','B) Sahte Ricat','C) Pankuş'],ans:1,okMsg:'Süpersin! Merkez sahte ricat yapar, kanatlar sarar!',badMsg:'Doğru cevap B) Sahte Ricat!'}
       ],
       [
-        {speaker:'defne',emo:'happy',text:'Hukuk Meydanındaki mermer podyum ve altın Adalet Terazisi 3 nokta ışıkla harika parlıyor!',emote:'wave'},
+        {speaker:'defne',emo:'happy',text:'Eski Çağ’da toplumsal düzeni korumak için yazılı ve sözlü hukuk kuralları doğdu. Adalet terazisinde hepsini karşılaştıralım!',emote:'wave'},
         {speaker:'hammurabi',emo:'serious',text:'Siyah stelimde kısasa kısas yazdım ama Hititlerin tazminat yaklaşımı daha yumuşaktır.',emote:'think'},
         {speaker:'senator',emo:'proud',text:'Roma 12 Levha Kanunları (MÖ 451) modern Avrupa hukukunun temelidir!',emote:'wave'},
         {speaker:'aksakal',emo:'happy',text:'Törenin 4 temeli: Könilik, Uzluk, Tüzlük ve Kişilik. Kağan bile töreye bağlıdır!',emote:'jump'},
         {type:'choice',speaker:'aksakal',prompt:'Töre’nin “Tüzlük” ilkesi ne demektir?',opts:['A) Eşitlik','B) Savaşçılık','C) Vergi'],ans:0,okMsg:'Aferin! Tüzlük = Eşitlik!',badMsg:'Doğru cevap A) Eşitlik!'}
       ],
       [
-        {speaker:'enlil',emo:'happy',text:'Aşağıdaki Gündüz↔Gece kaydırıcısını çekince gökyüzü, ay ışığı ve Ziggurat rasathane ışığı canlı değişiyor!',emote:'wave'},
-        {speaker:'imhotep',emo:'proud',text:'Gerçek 4 yüzlü eğimli Piramit, altın tepe ve Sfenks! Mumyalama tıbbı, Nil taşkınları geometriyi geliştirdi!',emote:'think'},
-        {speaker:'aybuke',emo:'happy',text:'Pazırık Halısı taşınabilir bozkır sanatımızın şaheseridir!',emote:'jump'},
-        {speaker:'defne',emo:'surprised',text:'Stüdyodan Ziggurat’ın kerpiç dokusunu veya Piramidin taş dokusunu canlı boyayabilirsin!',emote:'jump'},
+        {speaker:'enlil',emo:'happy',text:'Zigguratın alt katı tahıl deposu, orta katı tapınak ve okul, en üst katı ise yıldızları gözlediğimiz rasathanedir!',emote:'wave'},
+        {speaker:'imhotep',emo:'proud',text:'Nil taşkınlarını hesaplamak geometriyi ve 365 günlük Güneş takvimini, mumyalama geleneği ise tıp ve anatomiyi geliştirdi!',emote:'think'},
+        {speaker:'aybuke',emo:'happy',text:'Pazırık Halısı, dokumacılık ustalığımızın ve taşınabilir bozkır sanatımızın dünyaca ünlü şaheseridir!',emote:'jump'},
+        {speaker:'defne',emo:'surprised',text:'Astronomi, geometri, tıp ve taşınabilir sanat Eski Çağ’da bilimin ve kültürün temellerini attı!',emote:'jump'},
         {type:'choice',speaker:'imhotep',prompt:'Mumyalama geleneği hangi bilimlerin ilerlemesini sağladı?',opts:['A) Denizcilik','B) Tıp, anatomi ve eczacılık','C) Matbaa'],ans:1,okMsg:'Harikasın! Tıp, anatomi ve eczacılık!',badMsg:'Doğru cevap B) Tıp, anatomi ve eczacılık!'}
       ],
       [
-        {speaker:'alper',emo:'proud',text:'Kubbeli keçe otağımız ve bozkır atımızla yaz yaylasından kış kışlağına göç ediyoruz!',emote:'wave'},
-        {speaker:'demirci',emo:'happy',text:'Kış modunda sıcak otağ ateşi kar üzerinde yumuşacık parlıyor!',emote:'jump'},
+        {speaker:'alper',emo:'proud',text:'Kubbeli keçe otağımız ve bozkır atlarımızla yazın serin yaylaya, kışın sıcak kışlak vadisine göç ederiz!',emote:'wave'},
+        {speaker:'demirci',emo:'happy',text:'Tunç ve demir maden işçiliğiyle kemer tokaları, koşum takımları ve taşınabilir günlük eşyalar üretiriz!',emote:'jump'},
         {speaker:'hasan',emo:'curious',text:'Soru 16 (s. 160): Avantaj doğaya uyum ve dayanıklılık; dezavantaj sürü idaresinin zorluğudur!',emote:'think'},
         {speaker:'ali',emo:'happy',text:'Soru 17–18 (s. 160–161): Yılda 2 kez göç, ordu-millet ve taşınabilir sanatı güçlendirdi!',emote:'wave'},
         {type:'choice',speaker:'ali',prompt:'Konargöçer yaşam hangi sanatı öne çıkarmıştır?',opts:['A) Piramit','B) Halı, kilim, keçe ve maden gibi taşınabilir sanatlar','C) Amfitiyatro'],ans:1,okMsg:'Tebrikler! Tüm 6 bölümü bitirdin!',badMsg:'Doğru cevap B) Taşınabilir sanatlar!'}
